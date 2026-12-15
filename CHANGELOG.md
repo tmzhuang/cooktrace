@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 
 - **The Diary opens on the view you last picked** ([#120](https://github.com/TraceApps/cooktrace/issues/120)). It always opened on List, so anyone who plans in Month had to switch every time. The List, Week, Month or Photos view you pick is remembered and travels with your account, like the Pantry's grid or list. A week opened from a recipe's Planned For line, or a month opened from the heatmap, doesn't change it.
+- **MCP agents make, rename and delete cookbooks** ([#124](https://github.com/TraceApps/cooktrace/issues/124)). Agents could fill a cookbook but not make one, so "put my soups in a new Soups cookbook" stopped at the first step. New tools: `update_cookbook` (write tier) renames a cookbook or changes its description, and `create_cookbook` and `delete_cookbook` (destroy tier, `confirm: true`) make a regular cookbook and delete one. They follow the app's rules: a Sous Chef can rename a cookbook a kitchen shares with them, only its owner can delete it, and the recipes in a deleted cookbook stay.
 
 ### Changed
 
