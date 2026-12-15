@@ -7,6 +7,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- **The Diary opens on the view you last picked** ([#120](https://github.com/TraceApps/cooktrace/issues/120)). It always opened on List, so anyone who plans in Month had to switch every time. The List, Week, Month or Photos view you pick is remembered and travels with your account, like the Pantry's grid or list. A week opened from a recipe's Planned For line, or a month opened from the heatmap, doesn't change it.
+
 ### Changed
 
 - **The Diary list shows the next planned cook first** ([#119](https://github.com/TraceApps/cooktrace/issues/119)). Planned cooks sat above past ones but farthest-out first, so with a few weeks planned, tonight's cook was at the bottom of them. They now run soonest first, from today on; past cooks stay below, most recent first.
